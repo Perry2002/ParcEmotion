@@ -23,7 +23,7 @@ export default function HomePage({ onNavigate }: HomePageProps) {
             className="text-xl md:text-2xl text-gray-600"
             style={{ fontFamily: "'Quicksand', sans-serif" }}
           >
-            Entrez dans le monde de vos émotions...
+            Bienvenue dans le Parc d'Émotions, un espace virtuel unique où chaque clic vous fait vivre une expérience émotionnelle authentique.
           </p>
           <div className="mt-8 inline-block animate-bounce">
             <button
